@@ -1,0 +1,69 @@
+.mountain {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 0;
+  gap: 60px;
+  background-color: #f9f6ef; /* crème doux */
+}
+
+.mountain-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 35px;
+  flex-wrap: wrap;
+  max-width: 1400px;
+  width: 90%;
+}
+
+.mt-img {
+  flex: 1 1 30%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.mt-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.mountain-text {
+  text-align: center;
+  max-width: 600px;
+  margin-top: 20px;
+}
+
+.mountain-text h2 {
+  font-family: "Lora", serif;
+  font-size: 30px;
+  letter-spacing: 4px;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+}
+
+.mountain-text p {
+  font-family: "Roboto", sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  opacity: 0.85;
+  color: #2e2e2e;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .mt-img {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .mt-img {
+    flex: 1 1 80%;
+  }
+}
